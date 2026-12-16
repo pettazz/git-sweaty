@@ -20957,6 +20957,13 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-15",
+      "hour": 15,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -47727,11 +47734,20 @@
           "distance": 9684.9,
           "elevation_gain": 30.9,
           "moving_time": 2846.0
+        },
+        "2026-12-15": {
+          "activity_ids": [
+            21359552913
+          ],
+          "count": 1,
+          "distance": 8264.1,
+          "elevation_gain": 30.6,
+          "moving_time": 2459.0
         }
       }
     }
   },
-  "generated_at": "2026-12-15T11:47:34.071605+00:00",
+  "generated_at": "2026-12-16T07:15:34.951175+00:00",
   "other_bucket": "OtherSports",
   "type_meta": {
     "Run": {
